@@ -5,7 +5,6 @@ from PyQt6.QtWidgets import (
 )
 from PyQt6.QtCore import Qt
 
-
 class BankWindow(QMainWindow):
     def __init__(self):
         super().__init__()
